@@ -1,0 +1,1 @@
+I'd like to create a program that runs in a web browser that randomly creates mazes. There should be a grid of black squares, and the maze should be dug out of the black squares. There should be a green start cell, and a red end cell. The user can select an algorithm to solve the maze. When a start button is pressed, the computer should slowly animate the solution.
